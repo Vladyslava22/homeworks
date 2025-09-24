@@ -1,0 +1,36 @@
+* {
+margin: 0;
+padding: 0;
+}
+body {
+color: black;
+}
+.container {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+width:60%;
+height: 80vh;
+margin-left: 40vh;
+margin-top: 50px;
+}
+img {
+width:200px;
+height: 60%;
+}
+.block {
+background-color: black;
+height: 300px;
+text-align: center;
+color: white;
+}
+h1{
+margin-top: 30px;
+text-align: center;
+}
+h2 {
+padding: 10px;
+}
+h1 {
+font-size: 50px;
+}
